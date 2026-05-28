@@ -1,0 +1,42 @@
+.wrapper
+{
+    display: flex;
+    justify-content: center;
+}
+.card
+{
+    background-color: #C5E3E8;
+    color:gray;
+  
+    display: flex;
+    border: 5px solid black;
+  
+    justify-content: center;
+    padding: 20px;
+    
+}
+img
+{
+    
+  
+    
+    width: 200px;
+    height: 200px;
+    border: black solid 2px;
+}
+.text
+{
+    font-family: Verdana, Geneva, Tahoma, sans-seriff;
+    margin: 40px;
+ 
+    color: black;
+    font-size: large;
+    font-weight: bolder;
+    margin-top: 15px;
+    margin-bottom: 15px;
+
+}
+.content
+{
+    
+}
